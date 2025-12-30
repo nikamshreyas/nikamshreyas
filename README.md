@@ -25,13 +25,6 @@
 
 ---
 
-### 📊 GitHub Stats
-![Shreyas's GitHub stats](https://github-readme-stats.vercel.app/api?username=shreyasnikam&show_icons=true&theme=default)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shreyasnikam&layout=compact)
-
----
-
 ### 🔗 Connect With Me
 - 💼 LinkedIn: https://www.linkedin.com/in/shreyas-nikam/
 - 🧑‍💻 GitHub: https://github.com/shreyasnikam
